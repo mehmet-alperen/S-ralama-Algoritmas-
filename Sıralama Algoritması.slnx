@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Sıralama Algoritması/Sıralama Algoritması.vcxproj" Id="c9d3b564-b84f-451e-92a6-da017f6e824c" />
+</Solution>
